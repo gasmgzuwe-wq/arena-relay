@@ -1,0 +1,10 @@
+{
+  "name": "arena-magic-relay",
+  "version": "1.0.0",
+  "description": "Tiny WebSocket relay for Arena Magic online rooms (room code, no accounts, no dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
